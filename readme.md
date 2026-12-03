@@ -139,7 +139,7 @@ CPU inference is configured for the Transparent Background engine. The other eng
 ### 2. Clone the Repository
 
 ```bash
-git clone https://github.com/amitbasunias/image-background-remover.git
+git clone https://github.com/amitbasunias/Image-Background-Remover-Application.git
 
 cd background-remover
 ```
